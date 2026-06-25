@@ -1,264 +1,548 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Joselyne Ishimwe — Full-Stack Developer</title>
-</script>
-<link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Joselyne Ishimwe — Full-Stack Developer based in Kigali, Rwanda."/>
+  <meta name="author" content="Joselyne Ishimwe"/>
+  <title>Joselyne Ishimwe | Full-Stack Developer</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 </head>
-<body>
-<div class="cursor" id="cur"></div>
-<div class="cursor-ring" id="curRing"></div>
-<canvas id="canvas3d"></canvas>
+<body class="light-mode">
 
-<nav>
-  <div class="logo">J<span>.</span>Ishimwe</div>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="#contact" class="nav-cta">Hire Me</a>
-  <div class="theme-toggle">
-    <button class="theme-btn active" id="btn-dark" title="Dark" onclick="setTheme('dark',this)">🌙</button>
-    <button class="theme-btn" id="btn-light" title="Light" onclick="setTheme('light',this)">☀️</button>
-    <button class="theme-btn" id="btn-black" title="Black" onclick="setTheme('black',this)">⬛</button>
-  </div>
-  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" id="mobileClose">✕</button>
-  <a href="#about" class="mob-link">About</a>
-  <a href="#skills" class="mob-link">Skills</a>
-  <a href="#projects" class="mob-link">Projects</a>
-  <a href="#experience" class="mob-link">Experience</a>
-  <a href="#contact" class="mob-link">Contact</a>
-</div>
-
-<div class="page">
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-left">
-      <div class="hero-tag">🇷🇼 Based in Kigali, Rwanda</div>
-      <h1 class="hero-name">Ndayisenga<br/><span class="line2">Ishimwe Joselyne</span></h1>
-      <p class="hero-desc">Full-Stack Developer &amp; AI enthusiast building digital platforms that solve real problems — from ambulance systems to livestock marketplaces connecting Rwandan farmers with the world.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-gold">See My Work</a>
-        <a href="https://github.com/ishimwejoselyne" target="_blank" class="btn-ghost">GitHub ↗</a>
-        <a href="Joselyne_BRIDGE_CV.docx" download class="btn-cv">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
-          Download CV
-        </a>
-      </div>
-      <div class="hero-scroll"><div class="scroll-line"></div>scroll down</div>
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-brand">
+      <h2>Joselyne Ishimwe</h2>
     </div>
-    <div class="hero-right">
-      <canvas id="hero-canvas"></canvas>
-      <!-- PROFILE PICTURE ON GLOBE -->
-      <div class="hero-profile">
-        <div class="profile-frame">
-          <div class="profile-ring-outer"></div>
-          <div class="profile-ring-inner"></div>
-          <div class="profile-img-wrap" title="Click to upload your photo">
-            <div class="profile-glow"></div>
-            <img id="heroProfileImg" alt="Joselyne Ishimwe"/>
-            <div class="profile-placeholder" id="heroProfilePlaceholder">
-              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-              <span>Upload<br/>Photo</span>
+    <nav class="header-nav">
+      <a href="#home" class="nav-header active">Home</a>
+      <a href="#about" class="nav-header">About</a>
+      <a href="#skills" class="nav-header">Skills</a>
+      <a href="#experience" class="nav-header">Exp.</a>
+      <a href="#portfolio" class="nav-header">Work</a>
+      <a href="#testimonials" class="nav-header">Reviews</a>
+      <a href="#contact" class="nav-header">Contact</a>
+      <a href="#blog" class="nav-header">Blog</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+      <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+      </span>
+      <span class="toggle-label">MODE</span>
+    </button>
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="section-nav-title">HOME</div>
+      <div class="hero-bg-panel"></div>
+      <div class="hero-inner">
+        <div class="hero-text" data-aos="fade-right">
+          <p class="greeting">HELLO, WORLD!</p>
+          <h1 class="hero-name">I'm <span>Joselyne Ishimwe</span></h1>
+          <p class="hero-title">FULL-STACK DEVELOPER &amp; AI ENTHUSIAST</p>
+          <p class="hero-bio">Building digital platforms that solve real problems — from ambulance systems to livestock marketplaces connecting Rwandan farmers with the world.</p>
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn btn-primary">VIEW MY WORK</a>
+            <!-- Replace assets/cv.pdf with your CV file -->
+            <a href="assets/cv.pdf" class="btn btn-outline" download>DOWNLOAD CV</a>
+          </div>
+        </div>
+        <div class="hero-avatar" data-aos="fade-left">
+          <div class="avatar-box">
+            <!-- Add your photo as assets/img/profile.jpeg -->
+            <img src="assets/img/profile.jpeg" alt="Joselyne Ishimwe" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="avatar-placeholder">JI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about-section" id="about">
+      <div class="section-nav-title">ABOUT</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">ABOUT ME</span>
+          <h2 class="section-title">KNOW ME MORE</h2>
+        </div>
+        <div class="about-bio" data-aos="fade-up">
+          <p>Hi! I'm Joselyne Ishimwe, a Year 4 BBICT student at Mount Kenya University in Kigali, specialising in Full-Stack Development and Artificial Intelligence. I build complete digital products — polished frontends, solid backends, clean databases — and I've deployed real applications used by real people.</p>
+        </div>
+        <div class="about-grid" data-aos="fade-up">
+          <div class="info-col">
+            <div class="info-item"><span class="info-label">Full Name</span><span class="info-value">Ndayisenga Ishimwe Joselyne</span></div>
+            <div class="info-item"><span class="info-label">Nationality</span><span class="info-value">Rwandan</span></div>
+            <div class="info-item"><span class="info-label">Education</span><span class="info-value">BBICT — Year 4</span></div>
+            <div class="info-item"><span class="info-label">Freelance</span><span class="info-value available">Available</span></div>
+          </div>
+          <div class="info-col">
+            <div class="info-item"><span class="info-label">Address</span><span class="info-value">Kigali, Rwanda</span></div>
+            <div class="info-item"><span class="info-label">Phone</span><span class="info-value">+250 789 767 245</span></div>
+            <div class="info-item"><span class="info-label">Email</span><span class="info-value">cyubahirojojo@gmail.com</span></div>
+            <div class="info-item"><span class="info-label">Languages</span><span class="info-value">Kinyarwanda, English, French</span></div>
+          </div>
+        </div>
+        <a href="assets/cv.pdf" class="btn btn-outline" download data-aos="fade-up">DOWNLOAD CV</a>
+        <div class="stats-grid" data-aos="fade-up">
+          <div class="stat-card"><span class="stat-num" data-target="3">0</span><span class="stat-label">YEARS EXP.</span></div>
+          <div class="stat-card"><span class="stat-num" data-target="4">0</span><span class="stat-label">PROJECTS</span></div>
+          <div class="stat-card"><span class="stat-num" data-target="8">0</span><span class="stat-label">TECH STACK</span></div>
+          <div class="stat-card"><span class="stat-num" data-target="1">0</span><span class="stat-label">AWARDS WON</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section skills-section" id="skills">
+      <div class="section-nav-title">SKILLS</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">SKILLS</span>
+          <h2 class="section-title">WHAT I KNOW</h2>
+        </div>
+        <div class="skill-filters" data-aos="fade-up">
+          <button class="skill-filter-btn active" data-filter="all">All</button>
+          <button class="skill-filter-btn" data-filter="frontend">Frontend</button>
+          <button class="skill-filter-btn" data-filter="backend">Backend</button>
+          <button class="skill-filter-btn" data-filter="design">Design</button>
+        </div>
+        <div class="skills-grid" data-aos="fade-up">
+          <div class="skill-bar-item" data-category="frontend">
+            <div class="skill-meta"><span>HTML / CSS</span><span>90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="frontend">
+            <div class="skill-meta"><span>JavaScript</span><span>85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="frontend">
+            <div class="skill-meta"><span>React.js / TypeScript</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="backend">
+            <div class="skill-meta"><span>Node.js / Express</span><span>78%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="backend">
+            <div class="skill-meta"><span>Python / PHP</span><span>70%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="backend">
+            <div class="skill-meta"><span>PostgreSQL / MySQL</span><span>75%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="design">
+            <div class="skill-meta"><span>Tailwind CSS / UI</span><span>82%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-bar-item" data-category="backend">
+            <div class="skill-meta"><span>Git / GitHub</span><span>88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+        </div>
+        <div class="skill-tags" data-aos="fade-up">
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Tailwind</span>
+          <span class="tag">Python</span>
+          <span class="tag">Git</span>
+          <span class="tag">HTML/CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section experience-section" id="experience">
+      <div class="section-nav-title">EXP.</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">EXPERIENCE</span>
+          <h2 class="section-title">WHERE I'VE WORKED</h2>
+        </div>
+        <div class="timeline-grid">
+          <div class="timeline-col" data-aos="fade-right">
+            <h3 class="timeline-col-title">EXPERIENCE</h3>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-date">2024 – Present</span>
+                  <h4 class="tl-role">Full-Stack Development &amp; AI Intern — K-Lab Tech Up-Skills</h4>
+                  <p class="tl-desc">Intensive training in web development and AI fundamentals.</p>
+                  <p class="tl-achievement">🏆 Built and deployed web applications using modern technologies.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-date">2023 – 2024</span>
+                  <h4 class="tl-role">Trainer — SALTEL</h4>
+                  <p class="tl-desc">Network infrastructure, security &amp; Microsoft Office training.</p>
+                  <p class="tl-achievement">🏆 Simplified complex technical concepts for non-technical audiences.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-date">2023</span>
+                  <h4 class="tl-role">Report Officer — SALTEL</h4>
+                  <p class="tl-desc">Documentation &amp; reporting for consulting and infrastructure projects.</p>
+                  <p class="tl-achievement">🏆 Maintained accurate project documentation and client feedback.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-date">2022 – 2023</span>
+                  <h4 class="tl-role">Marketing &amp; Sales Officer — Academic Bridge</h4>
+                  <p class="tl-desc">Brand growth and student enrolment in Kigali.</p>
+                  <p class="tl-achievement">🏆 Drove enrolment growth through targeted outreach.</p>
+                </div>
+              </div>
             </div>
-            <input type="file" accept="image/*" id="heroProfileInput"/>
           </div>
-        </div>
-      </div>
-      <div class="hero-badge">
-        <div class="hero-badge-icon">🌱</div>
-        <div class="hero-badge-text"><strong>Salive</strong>Farm-to-Consumer Platform</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <div class="section reveal" id="about">
-    <div class="sec-eyebrow">About Me</div>
-    <h2 class="sec-title">Developer. Trainer.<br/><span>Problem Solver.</span></h2>
-    <div class="about-grid">
-      <div class="about-body">
-        <div class="about-top">
-          <div class="photo-slot" id="photoSlot" title="Click to upload your photo">
-            <div class="photo-ring"></div>
-            <img id="photoImg" alt="Joselyne Ishimwe"/>
-            <div class="photo-placeholder" id="photoPlaceholder">
-              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-              <span>Click to add<br/>your photo</span>
+          <div class="timeline-col" data-aos="fade-left">
+            <h3 class="timeline-col-title">EDUCATION</h3>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-date">2022 – Present</span>
+                  <h4 class="tl-role">BBICT — Business &amp; Information Communication Technology</h4>
+                  <p class="tl-desc">Mount Kenya University, Kigali Campus</p>
+                  <p class="tl-achievement">🏆 Specialising in Full-Stack Development &amp; AI.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <span class="tl-date">High School</span>
+                  <h4 class="tl-role">G.S. Kigeme-A</h4>
+                  <p class="tl-desc">Mathematics, Physics &amp; Computer Sciences</p>
+                  <p class="tl-achievement">🏆 Academic Excellence Award.</p>
+                </div>
+              </div>
             </div>
-            <input type="file" accept="image/*" id="photoInput"/>
-          </div>
-          <div>
-            <p>I'm a <strong>Year 4 BBICT student at Mount Kenya University</strong> in Kigali, specialising in Full-Stack Development and Artificial Intelligence. I build complete digital products — polished frontends, solid backends, clean databases — and I've deployed real applications used by real people.</p>
           </div>
         </div>
-        <p>My biggest personal project is <strong>Salive</strong>, a livestock marketplace I'm building solo — connecting Rwandan farmers directly with consumers, hotels, and restaurants, eliminating middlemen and putting fairer pricing in the hands of the people who need it most.</p>
-        <p>Beyond code, I've worked as a <strong>trainer, report officer, and marketing professional</strong> — which means I can walk into any room and explain what I built in plain language, to any audience.</p>
-        <div class="fact-list">
-          <div class="fact"><div class="fact-icon">🎓</div><div class="fact-text"><strong>Mount Kenya University</strong>BBICT — Year 4, Kigali Campus</div></div>
-          <div class="fact"><div class="fact-icon">📧</div><div class="fact-text"><strong>cyubahirojojo@gmail.com</strong>Open to opportunities &amp; collaborations</div></div>
-          <div class="fact"><div class="fact-icon">🏆</div><div class="fact-text"><strong>Academic Excellence Award</strong>Maths, Physics &amp; Computer Sciences — G.S. Kigeme-A</div></div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="section-nav-title">WORK</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">PORTFOLIO</span>
+          <h2 class="section-title">MY WORK</h2>
+        </div>
+        <div class="portfolio-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+          <button class="filter-btn" data-filter="design">UI Design</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid" data-aos="fade-up">
+
+          <!-- PROJECT: Edit title, links, tags, and add image to assets/img/ -->
+          <div class="project-card" data-category="fullstack" data-aos="zoom-in"
+               data-gh="https://github.com/ishimwejoselyne" data-live="#">
+            <div class="project-img">
+              <img src="assets/img/salive.png" alt="Salive" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder">SL</div>
+            </div>
+            <div class="project-overlay"><span class="overlay-icon">+</span></div>
+            <div class="project-info">
+              <h3 class="project-title">Salive — Livestock Marketplace</h3>
+              <p class="project-desc">Farm-to-consumer platform connecting Rwandan farmers with buyers</p>
+              <div class="project-tags"><span class="tag">React</span><span class="tag">PostgreSQL</span></div>
+              <div class="project-links">
+                <a href="https://github.com/ishimwejoselyne" class="btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" class="btn-sm btn-primary" target="_blank" rel="noopener">Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend" data-aos="zoom-in"
+               data-gh="https://github.com/ishimwejoselyne" data-live="https://fino-rise-frontend.vercel.app/">
+            <div class="project-img">
+              <img src="assets/img/finorise.png" alt="FinoRise" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder">FR</div>
+            </div>
+            <div class="project-overlay"><span class="overlay-icon">+</span></div>
+            <div class="project-info">
+              <h3 class="project-title">FinoRise — Finance Web App</h3>
+              <p class="project-desc">Financial literacy platform with learner &amp; partner portals</p>
+              <div class="project-tags"><span class="tag">React</span><span class="tag">Tailwind</span></div>
+              <div class="project-links">
+                <a href="https://github.com/ishimwejoselyne" class="btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://fino-rise-frontend.vercel.app/" class="btn-sm btn-primary" target="_blank" rel="noopener">Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="fullstack" data-aos="zoom-in"
+               data-gh="https://github.com/ishimwejoselyne" data-live="#">
+            <div class="project-img">
+              <img src="assets/img/ambulance.png" alt="Ambulance Booking" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder">AB</div>
+            </div>
+            <div class="project-overlay"><span class="overlay-icon">+</span></div>
+            <div class="project-info">
+              <h3 class="project-title">Ambulance Booking System</h3>
+              <p class="project-desc">Emergency ambulance booking with real-time tracking</p>
+              <div class="project-tags"><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+              <div class="project-links">
+                <a href="https://github.com/ishimwejoselyne" class="btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" class="btn-sm btn-primary" target="_blank" rel="noopener">Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend" data-aos="zoom-in"
+               data-gh="https://github.com/ishimwejoselyne" data-live="#">
+            <div class="project-img">
+              <img src="assets/img/driving.png" alt="Driving Permit Prep" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder">DP</div>
+            </div>
+            <div class="project-overlay"><span class="overlay-icon">+</span></div>
+            <div class="project-info">
+              <h3 class="project-title">Driving Permit Exam Prep</h3>
+              <p class="project-desc">Practice platform for Rwanda Category B driving permit exam</p>
+              <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">PHP</span></div>
+              <div class="project-links">
+                <a href="https://github.com/ishimwejoselyne" class="btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" class="btn-sm btn-primary" target="_blank" rel="noopener">Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend" data-aos="zoom-in"
+               data-gh="https://github.com/ishimwejoselyne" data-live="#">
+            <div class="project-img">
+              <img src="assets/img/portfolio.png" alt="Portfolio Website" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+              <div class="project-img-placeholder">PW</div>
+            </div>
+            <div class="project-overlay"><span class="overlay-icon">+</span></div>
+            <div class="project-info">
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-desc">Personal portfolio — this very site!</p>
+              <div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">JS</span></div>
+              <div class="project-links">
+                <a href="https://github.com/ishimwejoselyne" class="btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" class="btn-sm btn-primary" target="_blank" rel="noopener">Live Site</a>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
-      <div class="stats-col">
-        <div class="stat-box"><div class="stat-num">4+</div><div class="stat-lbl">Projects Built</div></div>
-        <div class="stat-box"><div class="stat-num">3+</div><div class="stat-lbl">Years Experience</div></div>
-        <div class="stat-box"><div class="stat-num">8+</div><div class="stat-lbl">Technologies</div></div>
-      </div>
-    </div>
-  </div>
 
-  <!-- SKILLS -->
-  <div class="section reveal" id="skills">
-    <div class="sec-eyebrow">Technical Skills</div>
-    <h2 class="sec-title">What I <span>Work With</span></h2>
-    <div class="skills-grid">
-      <div class="skill-card"><div class="skill-card-icon">🎨</div><div class="skill-card-name">Frontend</div><div class="pill-row"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">React.js</span><span class="pill">TypeScript</span><span class="pill">Tailwind CSS</span></div></div>
-      <div class="skill-card"><div class="skill-card-icon">⚙️</div><div class="skill-card-name">Backend</div><div class="pill-row"><span class="pill">Node.js</span><span class="pill">Express</span><span class="pill">PHP</span><span class="pill">Python</span><span class="pill">JWT</span><span class="pill">REST API</span></div></div>
-      <div class="skill-card"><div class="skill-card-icon">🗄️</div><div class="skill-card-name">Databases</div><div class="pill-row"><span class="pill">PostgreSQL</span><span class="pill">MySQL</span><span class="pill">MongoDB</span><span class="pill">Prisma ORM</span></div></div>
-      <div class="skill-card"><div class="skill-card-icon">🤖</div><div class="skill-card-name">AI &amp; Data</div><div class="pill-row"><span class="pill">AI Fundamentals</span><span class="pill">Data Analysis</span><span class="pill">Problem Solving</span></div></div>
-      <div class="skill-card"><div class="skill-card-icon">🛠️</div><div class="skill-card-name">Tools &amp; Platforms</div><div class="pill-row"><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">Vercel</span><span class="pill">Render</span><span class="pill">Cloudinary</span><span class="pill">VS Code</span></div></div>
-      <div class="skill-card"><div class="skill-card-icon">🌐</div><div class="skill-card-name">Networking &amp; Security</div><div class="pill-row"><span class="pill">Network Infra</span><span class="pill">Cybersecurity</span><span class="pill">MS Office Suite</span></div></div>
-    </div>
-  </div>
-
-  <!-- PROJECTS -->
-  <div class="section reveal" id="projects">
-    <div class="sec-eyebrow">Projects</div>
-    <h2 class="sec-title">Things I've <span>Built</span></h2>
-    <div class="projects-list">
-      <div class="proj-card featured">
-        <div>
-          <span class="proj-status s-progress">In Progress</span>
-          <div class="proj-title">Salive — Livestock Marketplace</div>
-          <p class="proj-desc">A web &amp; mobile PWA connecting livestock farmers directly with consumers, hotels, and restaurants across Rwanda — eliminating middlemen and improving pricing for both sides. Built entirely solo. Features deposit-based ordering, MTN MoMo &amp; Airtel Money payments, delivery tracking, and automatic invoice generation.</p>
-          <div class="proj-stack"><span class="stk">React 18</span><span class="stk">TypeScript</span><span class="stk">Node.js</span><span class="stk">Express</span><span class="stk">PostgreSQL</span><span class="stk">Prisma ORM</span><span class="stk">MoMo API</span><span class="stk">Cloudinary</span><span class="stk">Render</span></div>
-          <div class="proj-links"><a href="https://github.com/ishimwejoselyne" target="_blank" class="proj-link">↗ GitHub</a></div>
+      <div class="modal-overlay" id="projectModal">
+        <div class="modal-box">
+          <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+          <div class="modal-inner">
+            <div class="modal-img"><div class="modal-img-placeholder" id="modalImgText"></div></div>
+            <div class="modal-details">
+              <h3 id="modalTitle"></h3>
+              <p id="modalDesc"></p>
+              <div class="modal-tags" id="modalTags"></div>
+              <div class="modal-links" id="modalLinks"></div>
+            </div>
+          </div>
         </div>
-        <div class="proj-num">01</div>
       </div>
-      <div class="proj-card">
-        <div>
-          <span class="proj-status s-live">Live</span>
-          <div class="proj-title">FinoRise — Finance Web App</div>
-          <p class="proj-desc">A financial literacy platform with two portals — one for learners (modules, XP rewards, AI coaching, simulations) and one for partners. Features a clean blue gradient UI, progress tracking dashboard, and responsive design. Deployed live on Vercel.</p>
-          <div class="proj-stack"><span class="stk">React.js</span><span class="stk">Tailwind CSS</span><span class="stk">Vercel</span></div>
-          <div class="proj-links"><a href="https://fino-rise-frontend.vercel.app/" target="_blank" class="proj-link">↗ Live Site</a><a href="https://github.com/ishimwejoselyne" target="_blank" class="proj-link sec">GitHub</a></div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="section-nav-title">REVIEWS</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">TESTIMONIALS</span>
+          <h2 class="section-title">WHAT CLIENTS SAY</h2>
         </div>
-        <div class="proj-num">02</div>
-      </div>
-      <div class="proj-card">
-        <div>
-          <span class="proj-status s-academic">Academic</span>
-          <div class="proj-title">Ambulance Booking System</div>
-          <p class="proj-desc">Web-based emergency ambulance booking platform enabling users to request transport quickly. Features real-time booking, location tracking interface, driver management, and user notifications.</p>
-          <div class="proj-stack"><span class="stk">HTML/CSS</span><span class="stk">JavaScript</span><span class="stk">PHP</span><span class="stk">MySQL</span></div>
-          <div class="proj-links"><a href="https://github.com/ishimwejoselyne" target="_blank" class="proj-link">↗ GitHub</a></div>
+        <div class="testimonials-grid" data-aos="fade-up">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">Joselyne delivered a clean, responsive website for our project. Her attention to detail and ability to explain technical work in plain language made collaboration easy.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div class="author-info">
+                <span class="author-name">Mentor, K-Lab</span>
+                <span class="author-role">Tech Up-Skills Program</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">She understood our requirements quickly and produced maintainable code. A strong communicator who bridges the gap between tech and business.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SA</div>
+              <div class="author-info">
+                <span class="author-name">Supervisor, SALTEL</span>
+                <span class="author-role">Training &amp; Consulting</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <p class="testimonial-text">Her FinoRise platform design was modern, fast, and exactly what we envisioned. Would gladly work with her again on future projects.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">TC</div>
+              <div class="author-info">
+                <span class="author-name">Team Collaborator</span>
+                <span class="author-role">FinoRise Project</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
         </div>
-        <div class="proj-num">03</div>
       </div>
-      <div class="proj-card">
-        <div>
-          <span class="proj-status s-academic">Academic</span>
-          <div class="proj-title">Driving Permit Exam Prep</div>
-          <p class="proj-desc">Practice platform for Rwanda's Category B provisional driving permit exam — mock exams, categorised practice questions, and instant scoring with explanations to help learners pass first time.</p>
-          <div class="proj-stack"><span class="stk">HTML/CSS</span><span class="stk">JavaScript</span><span class="stk">PHP</span><span class="stk">MySQL</span></div>
-          <div class="proj-links"><a href="https://github.com/ishimwejoselyne" target="_blank" class="proj-link">↗ GitHub</a></div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="section blog-section" id="blog">
+      <div class="section-nav-title">BLOG</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">LATEST POSTS</span>
+          <h2 class="section-title">MY BLOG</h2>
         </div>
-        <div class="proj-num">04</div>
+        <div class="blog-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="tutorial">Tutorial</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="devtips">Dev Tips</button>
+          <button class="filter-btn" data-filter="career">Career</button>
+        </div>
+        <div class="blog-grid" id="blogGrid" data-aos="fade-up">
+          <article class="blog-card" data-category="devtips">
+            <div class="blog-img"><div class="blog-img-placeholder">AI</div></div>
+            <div class="blog-body">
+              <span class="blog-cat devtips">Dev Tips</span>
+              <span class="blog-date">Mar 2026</span>
+              <h3 class="blog-title">Getting Started with Full-Stack Development in 2026</h3>
+              <p class="blog-excerpt">A practical roadmap for students and beginners building their first complete web applications.</p>
+              <a href="#" class="blog-read-more">READ MORE →</a>
+            </div>
+          </article>
+          <article class="blog-card" data-category="tutorial">
+            <div class="blog-img"><div class="blog-img-placeholder">RW</div></div>
+            <div class="blog-body">
+              <span class="blog-cat tutorial">Tutorial</span>
+              <span class="blog-date">Feb 2026</span>
+              <h3 class="blog-title">Building for Rwanda: Local Payment APIs &amp; Mobile Money</h3>
+              <p class="blog-excerpt">How to integrate MTN MoMo and Airtel Money into your web apps for the Rwandan market.</p>
+              <a href="#" class="blog-read-more">READ MORE →</a>
+            </div>
+          </article>
+          <article class="blog-card" data-category="career">
+            <div class="blog-img"><div class="blog-img-placeholder">CS</div></div>
+            <div class="blog-body">
+              <span class="blog-cat career">Career</span>
+              <span class="blog-date">Jan 2026</span>
+              <h3 class="blog-title">From Intern to Builder: Lessons from K-Lab Tech Up-Skills</h3>
+              <p class="blog-excerpt">What I learned during intensive full-stack and AI training in Kigali's innovation ecosystem.</p>
+              <a href="#" class="blog-read-more">READ MORE →</a>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact-section" id="contact">
+      <div class="section-nav-title">CONTACT</div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">CONTACT</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right">
+            <p class="contact-intro">Feel free to reach out. I am always open to new projects, creative ideas, and opportunities to collaborate.</p>
+            <div class="contact-item">
+              <div class="contact-icon">@</div>
+              <div><span class="contact-label">EMAIL</span><span class="contact-value">cyubahirojojo@gmail.com</span></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">☎</div>
+              <div><span class="contact-label">PHONE</span><span class="contact-value">+250 789 767 245</span></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">⌖</div>
+              <div><span class="contact-label">LOCATION</span><span class="contact-value">Kigali, Rwanda</span></div>
+            </div>
+            <div class="contact-socials">
+              <span class="contact-label">FIND ME ON</span>
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/ishimwe-jojo" target="_blank" rel="noopener" class="btn btn-primary" title="LinkedIn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4-3.113v8.717h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="https://github.com/ishimwejoselyne" target="_blank" rel="noopener" class="btn btn-outline" title="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="https://wa.me/250789767245" target="_blank" rel="noopener" class="btn btn-outline" title="WhatsApp">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 012.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.18-.31.08-1.26.33.33-1.22.09-.34-.2-.32a8.188 8.188 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24M8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.07 0 1.22.89 2.39 1 2.56.12.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.27-.25-.14-1.47-.74-1.69-.82-.23-.08-.37-.12-.56.12-.16.25-.64.81-.78.97-.15.17-.29.19-.53.07-.26-.13-1.06-.39-2.02-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.24-.01-.39.11-.5.11-.11.27-.29.37-.44.13-.14.17-.25.27-.42.09-.16.04-.3-.02-.41-.06-.11-.49-1.21-.68-1.65-.18-.44-.37-.38-.49-.39-.11 0-.24-.01-.37-.01z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm" data-aos="fade-left" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="firstName" name="firstName" placeholder="First Name" required/>
+                <span class="form-error" id="firstNameError"></span>
+              </div>
+              <div class="form-group">
+                <input type="text" id="lastName" name="lastName" placeholder="Last Name" required/>
+                <span class="form-error" id="lastNameError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder="Email Address *" required/>
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder="Subject" required/>
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" placeholder="Your Message *" rows="5" required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <p class="form-note">* Required fields</p>
+            <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+            <div class="form-success" id="formSuccess">✓ Message sent successfully! I'll get back to you soon.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2026 Joselyne Ishimwe. All Rights Reserved. Designed with passion in Rwanda.</p>
+      <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
     </div>
-  </div>
+  </footer>
 
-  <!-- EXPERIENCE -->
-  <div class="section reveal" id="experience">
-    <div class="sec-eyebrow">Experience</div>
-    <h2 class="sec-title">Where I've <span>Worked</span></h2>
-    <div class="exp-timeline">
-      <div class="exp-item">
-        <div class="exp-dot"></div>
-        <div class="exp-period">K-Lab Tech Up-Skills · Kigali</div>
-        <div class="exp-role">Full-Stack Development &amp; AI Intern</div>
-        <div class="exp-company">Intensive training in web development and AI.</div>
-        <ul class="exp-bullets">
-          <li>Built and deployed web applications using modern front-end and back-end technologies.</li>
-          <li>Applied AI concepts to real-world problem-solving projects.</li>
-          <li>Completed intensive training in full-stack web development and AI fundamentals.</li>
-        </ul>
-      </div>
-      <div class="exp-item">
-        <div class="exp-dot"></div>
-        <div class="exp-period">SALTEL · Kigali</div>
-        <div class="exp-role">Trainer</div>
-        <div class="exp-company">Network infrastructure, security &amp; Microsoft Office training.</div>
-        <ul class="exp-bullets">
-          <li>Conducted Microsoft Office training (Word, Excel, PowerPoint, Outlook) for clients and staff.</li>
-          <li>Delivered sessions on network infrastructure, security solutions, and consulting services.</li>
-          <li>Simplified complex technical concepts in cybersecurity for diverse non-technical audiences.</li>
-        </ul>
-      </div>
-      <div class="exp-item">
-        <div class="exp-dot"></div>
-        <div class="exp-period">SALTEL · Kigali</div>
-        <div class="exp-role">Report Officer</div>
-        <div class="exp-company">Documentation &amp; reporting for consulting and infrastructure projects.</div>
-        <ul class="exp-bullets">
-          <li>Prepared detailed reports on consulting, network infrastructure, and security projects.</li>
-          <li>Maintained accurate documentation of implementation progress and client feedback.</li>
-        </ul>
-      </div>
-      <div class="exp-item">
-        <div class="exp-dot green"></div>
-        <div class="exp-period">Academic Bridge · Kigali</div>
-        <div class="exp-role">Marketing &amp; Sales Officer</div>
-        <div class="exp-company">Brand growth and student enrolment.</div>
-        <ul class="exp-bullets">
-          <li>Developed and executed marketing strategies to increase brand visibility.</li>
-          <li>Managed sales outreach and client engagement to drive enrolment growth.</li>
-        </ul>
-      </div>
-    </div>
-    <div class="award-card reveal">
-      <div class="award-icon">🏆</div>
-      <div>
-        <div class="award-title">Academic Excellence Award</div>
-        <div class="award-sub">Mathematics, Physics &amp; Computer Sciences — G.S. Kigeme-A, High School</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- CONTACT -->
-  <div class="section reveal" id="contact">
-    <div class="contact-box">
-      <div class="sec-eyebrow" style="margin-bottom:12px;">Get In Touch</div>
-      <div class="contact-title">Let's Build Something<br/><span style="color:var(--gold)">Together</span></div>
-      <p class="contact-sub">Open to full-time roles, freelance projects, and interesting collaborations.<br/>Based in Kigali, Rwanda — available remotely worldwide.</p>
-      <div class="contact-row">
-        <a href="mailto:cyubahirojojo@gmail.com" class="c-link"><span class="c-icon">✉️</span>cyubahirojojo@gmail.com</a>
-        <a href="https://github.com/ishimwejoselyne" target="_blank" class="c-link"><span class="c-icon">🐙</span>github.com/ishimwejoselyne</a>
-        <a href="https://www.linkedin.com/in/ishimwe-jojo" target="_blank" class="c-link"><span class="c-icon">💼</span>linkedin.com/in/ishimwe-jojo</a>
-        <a href="tel:0789767245" class="c-link"><span class="c-icon">📞</span>0789767245</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<footer>
-  <p>Designed &amp; Built by <strong style="color:var(--gold)">Ndayisenga Ishimwe Joselyne</strong> · Kigali, Rwanda · 2025</p>
-</footer>
-
-
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
